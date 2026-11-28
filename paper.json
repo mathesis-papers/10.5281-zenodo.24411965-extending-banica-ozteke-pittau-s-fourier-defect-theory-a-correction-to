@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24411965",
     "current_version": 2,
     "doi": "10.5281/zenodo.24411966",
+    "kind": "note",
     "lean_source": {
       "revision": "43ced8a8460ce89a7c5cae3deeac10e5fc08d565",
       "url": "https://github.com/the-omega-institute/trureturing/blob/43ced8a8460ce89a7c5cae3deeac10e5fc08d565/D5/S3/Quantum/Tomography/Hadamard/BanicaTruncationRefutation.lean"
@@ -55,10 +56,12 @@
     "title": "Extending Banica–Özteke–Pittau's Fourier defect theory: a correction to their truncation conjecture",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T15:23:07.046045649Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "banica-ozteke-pittau-2018-truncation-isolation"
